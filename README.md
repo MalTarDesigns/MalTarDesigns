@@ -1,27 +1,33 @@
 # Jamal Johnson
 
-I build agent platforms, AI-assisted development workflows, and the evaluation
-harnesses that keep them honest. Lead developer, focused on putting LLMs into
-real engineering workflows rather than demos.
+I build AI-assisted development workflows and agents, and the tests that keep
+them honest. Lead developer, focused on putting LLMs into real engineering
+workflows rather than demos.
 
 ## What I am working on now
 
-[agent-evals](https://github.com/MalTarDesigns/agent-evals), an open evaluation
-harness for LLM agents and skills. Agent behavior is easy to demo and hard to
-measure, so the harness runs a fixed set of cases against a skill, scores the
-output with exact, fuzzy, and model-judged checks, and reports what changed
-between runs. The goal is to make a regression in an agent's behavior as visible
-as a failing unit test. It is still in active development.
+[gated-dev-workflow](https://github.com/MalTarDesigns/gated-dev-workflow), a
+Claude Code plugin that takes a ticket or a GitHub issue to a reviewed pull
+request without giving the AI full control. It writes a plan and stops for
+approval before it touches any code. For a bug it writes a failing test first,
+gets a second agent to review the fix, and opens a draft PR with the before and
+after test results as proof.
 
 ## What I work with
 
-- Claude API, MCP, agent and skill authoring
+- Claude API, Claude Code plugins, MCP, agent and skill authoring
 - LLM evaluation: case design, scoring, model-as-judge
 - TypeScript, Python
 - Angular, Node
 
 ## Projects
 
+- **[agent-evals](https://github.com/MalTarDesigns/agent-evals)**, an evaluation
+  harness for LLM agents and skills: it runs a fixed set of cases, scores the
+  output, and reports what changed between runs.
+- **[ridedesk](https://github.com/MalTarDesigns/ridedesk)**, a booking and AI
+  intake system for small service businesses, built with Angular, FastAPI,
+  Postgres and Claude.
 - **[ai-pdf-chatbot](https://github.com/MalTarDesigns/ai-pdf-chatbot)**,
   a learning project: retrieval-augmented document analysis built with Angular
   and LangChain, using vector embeddings to answer questions against a PDF.
